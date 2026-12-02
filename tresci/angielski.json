@@ -874,5 +874,1228 @@
         "❌ She mights come → ✅ She **might** come"
       ], "uwaga": "Modalne nie dostają **-s** w 3. osobie." }
     ]
+  },
+  {
+    "id": 37,
+    "typ": "quiz",
+    "dzial": "Modal Verbs",
+    "temat": "Quiz: modal verbs",
+    "opis": "Mustn't, don't have to, must, can't – trzy zadania z czasowników modalnych.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "QUIZ 🧠",
+        "tytul": "Musisz czy **nie wolno?**",
+        "pod": "Modal verbs – 3 zadania 👉"
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Wybierz poprawną formę",
+        "tresc": "You ___ smoke here. It's forbidden.",
+        "odp": [
+          "don't have to",
+          "mustn't",
+          "might not",
+          "needn't"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. mustn't",
+        "tresc": "Zakaz → **mustn't** (nie wolno). Don't have to i needn't = nie musisz."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Uzupełnij lukę",
+        "tresc": "Tomorrow is Sunday, so I ___ get up early.\n(nie muszę)"
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "don't have to",
+        "tresc": "Brak obowiązku → **don't have to** (możliwe też: needn't)."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Popraw błąd (logiczny!)",
+        "tresc": "Her car isn't here. She must be at home."
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "She **can't be** at home.",
+        "tresc": "Samochodu nie ma, więc na pewno jej nie ma w domu → **can't be**."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "typ": "lekcja",
+    "dzial": "Modal Verbs",
+    "temat": "Modal perfect – dedukcja o przeszłości",
+    "opis": "Must have, can't have, might have – jak wnioskować o tym, co się stało.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #38",
+        "tytul": "It must have rained – **dedukcja o przeszłości**",
+        "pod": "Modal + have + III forma 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Budowa",
+        "punkty": [
+          "**modal + have + III forma**",
+          "must have **done**, can't have **seen**",
+          "might have **gone**"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "must have – na pewno tak",
+        "punkty": [
+          "The streets are wet. It **must have rained**.",
+          "Musiało padać."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "can't have – na pewno nie",
+        "punkty": [
+          "He **can't have seen** me. He was asleep.",
+          "Nie mógł mnie widzieć. Spał."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "might / may / could have – może",
+        "punkty": [
+          "She's late. She **might have missed** the bus.",
+          "Może spóźniła się na autobus."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Typowe błędy ⚠️",
+        "punkty": [
+          "❌ He must have went → ✅ He must have **gone**",
+          "❌ She must had seen it → ✅ She must **have** seen it",
+          "❌ He mustn't have seen me (= na pewno nie) → ✅ He **can't have** seen me"
+        ],
+        "numeruj": false,
+        "uwaga": "Zawsze **have** – także w 3. osobie (nie has!)."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "typ": "lekcja",
+    "dzial": "Modal Verbs",
+    "temat": "should have, could have, needn't have",
+    "opis": "Powinieneś był, mogłeś, niepotrzebnie – żal i krytyka w przeszłości.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #39",
+        "tytul": "Powinieneś był… – **should have**",
+        "pod": "Żal i pretensje po angielsku 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "should have – powinieneś był",
+        "punkty": [
+          "You **should have told** me! – Powinieneś był mi powiedzieć!",
+          "I **shouldn't have eaten** so much. – Nie powinienem był tyle jeść."
+        ],
+        "uwaga": "Coś się stało (albo nie), a było inaczej, niż trzeba."
+      },
+      {
+        "t": "punkty",
+        "tytul": "could have – mogłeś",
+        "punkty": [
+          "You **could have asked** me for help.",
+          "Mogłeś poprosić mnie o pomoc (ale nie poprosiłeś)."
+        ]
+      },
+      {
+        "t": "porownanie",
+        "tytul": "needn't have vs didn't need to",
+        "lewa": {
+          "naglowek": "needn't have done",
+          "punkty": [
+            "zrobiłeś to – **niepotrzebnie**",
+            "I **needn't have bought** milk. We had some.",
+            "Niepotrzebnie kupiłem mleko."
+          ]
+        },
+        "prawa": {
+          "naglowek": "didn't need to",
+          "punkty": [
+            "nie było potrzeby",
+            "I **didn't need to** buy milk.",
+            "Nie musiałem kupować mleka."
+          ]
+        }
+      },
+      {
+        "t": "punkty",
+        "tytul": "Typowe błędy ⚠️",
+        "punkty": [
+          "❌ You should told me → ✅ You should **have told** me",
+          "❌ I should of called → ✅ I should **have** called",
+          "❌ You could helped me → ✅ You could **have helped** me"
+        ],
+        "numeruj": false,
+        "uwaga": "„should’ve” brzmi jak „should of” – ale piszemy **have**."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "typ": "quiz",
+    "dzial": "Modal Verbs",
+    "temat": "Quiz: modal perfect",
+    "opis": "Must have, should have, can't have – sprawdź, czy pamiętasz budowę i znaczenie.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "QUIZ 🧠",
+        "tytul": "Must have… **czy pamiętasz?**",
+        "pod": "Modal perfect – 3 zadania 👉"
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Wybierz poprawną formę",
+        "tresc": "The ground is wet. It ___ in the night.",
+        "odp": [
+          "must rain",
+          "must have rained",
+          "can't have rained",
+          "should have rained"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. must have rained",
+        "tresc": "Wniosek o przeszłości, jesteśmy pewni → **must have + III forma**."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Uzupełnij lukę",
+        "tresc": "Szkoda, że mi nie powiedziałeś!\nYou ___ (tell) me!"
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "should have told",
+        "tresc": "Pretensja o przeszłość → **should have + III forma**."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Popraw błąd",
+        "tresc": "He can't have went home already."
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "He can't have **gone** home already.",
+        "tresc": "Po have zawsze **III forma**: go – went – **gone**."
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "typ": "lekcja",
+    "dzial": "Gerund & Infinitive",
+    "temat": "Gerund vs infinitive – podstawy",
+    "opis": "Kiedy -ing, a kiedy to + czasownik? Najważniejsze czasowniki i zasada z przyimkami.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #41",
+        "tytul": "I enjoy to read? **Nie!**",
+        "pod": "-ing czy to? Zasady w minutę 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "-ing (gerund) po…",
+        "punkty": [
+          "enjoy, mind, avoid, finish, suggest, can't stand",
+          "I **enjoy reading**. – Lubię czytać.",
+          "She **avoids eating** meat. – Unika jedzenia mięsa."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "to + czasownik po…",
+        "punkty": [
+          "want, decide, hope, plan, refuse, agree, would like",
+          "She **decided to leave**. – Postanowiła wyjechać.",
+          "I **hope to see** you soon. – Mam nadzieję, że wkrótce cię zobaczę."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Po przyimku – zawsze -ing",
+        "punkty": [
+          "I'm good **at swimming**. – Dobrze pływam.",
+          "Thanks **for helping** me. – Dzięki za pomoc.",
+          "I'm interested **in learning** Spanish."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Bez to: make, let, modalne",
+        "punkty": [
+          "My mum **made me clean** my room.",
+          "Mama kazała mi posprzątać pokój.",
+          "They **let us leave** early. – Pozwolili nam wyjść wcześniej."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Typowe błędy ⚠️",
+        "punkty": [
+          "❌ I enjoy to read → ✅ I enjoy **reading**",
+          "❌ I look forward to see you → ✅ …to **seeing** you",
+          "❌ He suggested to go → ✅ He suggested **going**"
+        ],
+        "numeruj": false,
+        "uwaga": "W **look forward to** „to” jest przyimkiem → -ing."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "typ": "lekcja",
+    "dzial": "Gerund & Infinitive",
+    "temat": "stop, remember, forget, try",
+    "opis": "Te czasowniki zmieniają znaczenie w zależności od formy: -ing czy to.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #42",
+        "tytul": "Stop smoking ≠ **stop to smoke**",
+        "pod": "Jedna forma – inne znaczenie 👉"
+      },
+      {
+        "t": "porownanie",
+        "tytul": "stop",
+        "lewa": {
+          "naglowek": "stop + -ing = przestać",
+          "punkty": [
+            "He **stopped smoking**.",
+            "Rzucił palenie."
+          ]
+        },
+        "prawa": {
+          "naglowek": "stop + to = zatrzymać się, żeby",
+          "punkty": [
+            "He **stopped to smoke**.",
+            "Zatrzymał się, żeby zapalić."
+          ]
+        }
+      },
+      {
+        "t": "porownanie",
+        "tytul": "remember",
+        "lewa": {
+          "naglowek": "remember + -ing",
+          "punkty": [
+            "pamiętam, że coś zrobiłem",
+            "I **remember locking** the door.",
+            "Pamiętam, że zamknąłem drzwi."
+          ]
+        },
+        "prawa": {
+          "naglowek": "remember + to",
+          "punkty": [
+            "pamiętać, żeby coś zrobić",
+            "**Remember to lock** the door.",
+            "Pamiętaj, żeby zamknąć drzwi."
+          ]
+        }
+      },
+      {
+        "t": "porownanie",
+        "tytul": "forget",
+        "lewa": {
+          "naglowek": "forget + -ing",
+          "punkty": [
+            "nie zapomnę, jak coś się stało",
+            "I'll never **forget meeting** her.",
+            "Nie zapomnę, jak ją poznałem."
+          ]
+        },
+        "prawa": {
+          "naglowek": "forget + to",
+          "punkty": [
+            "zapomnieć coś zrobić",
+            "Don't **forget to call** me.",
+            "Nie zapomnij do mnie zadzwonić."
+          ]
+        }
+      },
+      {
+        "t": "porownanie",
+        "tytul": "try",
+        "lewa": {
+          "naglowek": "try + -ing = spróbować (test)",
+          "punkty": [
+            "**Try restarting** the computer.",
+            "Spróbuj zrestartować komputer."
+          ]
+        },
+        "prawa": {
+          "naglowek": "try + to = starać się (wysiłek)",
+          "punkty": [
+            "I **tried to open** the window, but it was stuck.",
+            "Próbowałem otworzyć okno, ale się zacięło."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "typ": "quiz",
+    "dzial": "Gerund & Infinitive",
+    "temat": "Quiz: gerund i infinitive",
+    "opis": "-ing czy to? Trzy zadania z gerund i infinitive.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "QUIZ 🧠",
+        "tytul": "-ing czy to? **Sprawdź się**",
+        "pod": "Gerund i infinitive – 3 zadania 👉"
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Wybierz poprawną formę",
+        "tresc": "I'm looking forward to ___ you.",
+        "odp": [
+          "see",
+          "seeing",
+          "to see",
+          "saw"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. seeing",
+        "tresc": "W **look forward to** „to” to przyimek → **-ing**."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Wybierz poprawną formę",
+        "tresc": "We stopped ___ a coffee on the way to Gdańsk.\n(= zatrzymaliśmy się, żeby wypić kawę)",
+        "odp": [
+          "drinking",
+          "to drink",
+          "drink",
+          "drank"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. to drink",
+        "tresc": "**stop + to** = zatrzymać się, żeby coś zrobić. Stop drinking = przestać pić."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Popraw błąd",
+        "tresc": "My parents don't let me to go out on weekdays."
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "…don't let me **go** out on weekdays.",
+        "tresc": "Po **let** i **make** bezokolicznik bez to."
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "typ": "lekcja",
+    "dzial": "Articles",
+    "temat": "Przedimek a / an",
+    "opis": "Kiedy a, kiedy an i dlaczego „She is doctor” to błąd.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #44",
+        "tytul": "She is doctor? **Brakuje „a”!**",
+        "pod": "Przedimek a/an – bez wpadek 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Kiedy a / an?",
+        "punkty": [
+          "Rzeczownik **policzalny** w liczbie pojedynczej",
+          "Coś pojawia się pierwszy raz / jedno z wielu",
+          "I have **a** dog. – Mam psa."
+        ]
+      },
+      {
+        "t": "porownanie",
+        "tytul": "a czy an? Decyduje wymowa",
+        "lewa": {
+          "naglowek": "a + dźwięk spółgłoski",
+          "punkty": [
+            "**a** university /juː/",
+            "**a** uniform",
+            "**a** European"
+          ]
+        },
+        "prawa": {
+          "naglowek": "an + dźwięk samogłoski",
+          "punkty": [
+            "**an** hour (h nieme)",
+            "**an** umbrella",
+            "**an** honest man"
+          ]
+        }
+      },
+      {
+        "t": "punkty",
+        "tytul": "Zawody – Polacy o tym zapominają",
+        "punkty": [
+          "She's **a** doctor. – Jest lekarką.",
+          "I want to be **an** engineer. – Chcę być inżynierem."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Typowe błędy ⚠️",
+        "punkty": [
+          "❌ He is teacher → ✅ He is **a** teacher",
+          "❌ an advice → ✅ **some** advice / **a piece of** advice",
+          "❌ What a awful weather! → ✅ What **awful weather**!"
+        ],
+        "numeruj": false,
+        "uwaga": "Advice, information, news, weather są **niepoliczalne** – bez a/an."
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "typ": "lekcja",
+    "dzial": "Articles",
+    "temat": "the czy bez przedimka?",
+    "opis": "Kiedy the, a kiedy nic? Zasady, które ratują punkty na maturze.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #45",
+        "tytul": "Life is beautiful – **bez „the”!**",
+        "pod": "the czy nic? 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "the – kiedy?",
+        "punkty": [
+          "Coś już znanego: I have a dog. **The** dog is black.",
+          "Jedyne w swoim rodzaju: **the** sun, **the** Internet",
+          "Stopień najwyższy: **the** best, **the** tallest",
+          "Instrumenty: play **the** piano"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Bez przedimka – ogólnie",
+        "punkty": [
+          "**Dogs** are loyal. – Psy są wierne.",
+          "I love **music**. – Kocham muzykę.",
+          "have **breakfast**, go to **bed**, play **football**"
+        ]
+      },
+      {
+        "t": "porownanie",
+        "tytul": "Nazwy geograficzne",
+        "lewa": {
+          "naglowek": "z the",
+          "punkty": [
+            "**the** USA, **the** UK",
+            "**the** Alps",
+            "**the** Vistula, **the** Atlantic"
+          ]
+        },
+        "prawa": {
+          "naglowek": "bez the",
+          "punkty": [
+            "Poland, France",
+            "Mount Everest",
+            "Lake Garda"
+          ]
+        }
+      },
+      {
+        "t": "punkty",
+        "tytul": "Typowe błędy ⚠️",
+        "punkty": [
+          "❌ The life is short → ✅ **Life** is short",
+          "❌ The people are often busy (ogólnie) → ✅ **People** are…",
+          "❌ I live in the Poland → ✅ I live in **Poland**"
+        ],
+        "numeruj": false,
+        "uwaga": "Mówisz o czymś **ogólnie** (l. mnoga lub niepoliczalne) → bez the."
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "typ": "quiz",
+    "dzial": "Articles",
+    "temat": "Quiz: przedimki",
+    "opis": "a, an, the czy nic? Trzy zadania z przedimków.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "QUIZ 🧠",
+        "tytul": "a, an, the… **czy nic?**",
+        "pod": "Przedimki – 3 zadania 👉"
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Wybierz poprawną formę",
+        "tresc": "My sister is ___ engineer.",
+        "odp": [
+          "a",
+          "an",
+          "the",
+          "– (nic)"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. an",
+        "tresc": "Zawód → a/an. **Engineer** zaczyna się od dźwięku samogłoski → **an**."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Uzupełnij luki",
+        "tresc": "___ moon goes around ___ Earth."
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "The moon goes around the Earth.",
+        "tresc": "Rzeczy jedyne w swoim rodzaju → **the**."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Popraw błąd",
+        "tresc": "Can you give me an advice?"
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "Can you give me **some advice** / **a piece of advice**?",
+        "tresc": "Advice jest **niepoliczalne** – nie łączy się z a/an."
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "typ": "lekcja",
+    "dzial": "Comparison",
+    "temat": "Stopniowanie przymiotników",
+    "opis": "-er czy more? Zasady stopniowania i pisowni, plus than.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #47",
+        "tytul": "Bigger, nie **more bigger**",
+        "pod": "Stopniowanie w minutę 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Krótkie przymiotniki: -er, -est",
+        "punkty": [
+          "cheap – **cheaper** – **the cheapest**",
+          "big – **bigger** – the biggest (podwojenie)",
+          "happy – **happier** – the happiest (y → i)"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Dłuższe: more, the most",
+        "punkty": [
+          "expensive – **more** expensive – **the most** expensive",
+          "interesting – **more** interesting – **the most** interesting"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Porównanie: than",
+        "punkty": [
+          "My brother is **taller than** me.",
+          "Mój brat jest wyższy ode mnie."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Typowe błędy ⚠️",
+        "punkty": [
+          "❌ more bigger → ✅ **bigger**",
+          "❌ more easy → ✅ **easier**",
+          "❌ taller then me → ✅ taller **than** me"
+        ],
+        "numeruj": false,
+        "uwaga": "**then** = potem, **than** = niż."
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "typ": "lekcja",
+    "dzial": "Comparison",
+    "temat": "Stopniowanie: wyjątki i konstrukcje",
+    "opis": "Good – better – the best, as… as i „im więcej, tym lepiej” po angielsku.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #48",
+        "tytul": "Gooder? **Nie istnieje!**",
+        "pod": "Wyjątki i konstrukcje 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Nieregularne",
+        "punkty": [
+          "good – **better** – **the best**",
+          "bad – **worse** – **the worst**",
+          "far – **further** – **the furthest**",
+          "many/much – **more** – **the most**"
+        ],
+        "numeruj": false
+      },
+      {
+        "t": "punkty",
+        "tytul": "as… as – tak… jak",
+        "punkty": [
+          "She's **as tall as** her mum. – Jest tak wysoka jak mama.",
+          "It's **not as cold as** yesterday. – Nie jest tak zimno jak wczoraj."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Im…, tym…",
+        "punkty": [
+          "**The more** you practise, **the better** you get.",
+          "Im więcej ćwiczysz, tym lepiej ci idzie."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Typowe błędy ⚠️",
+        "punkty": [
+          "❌ very better → ✅ **much** better (dużo lepszy)",
+          "❌ worst than → ✅ **worse** than",
+          "❌ the most good → ✅ **the best**"
+        ],
+        "numeruj": false,
+        "uwaga": "**worse** = gorszy, **the worst** = najgorszy."
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "typ": "quiz",
+    "dzial": "Comparison",
+    "temat": "Quiz: stopniowanie przymiotników",
+    "opis": "Better, worse, hotter – trzy zadania ze stopniowania.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "QUIZ 🧠",
+        "tytul": "Better czy **the best?**",
+        "pod": "Stopniowanie – 3 zadania 👉"
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Wybierz poprawną formę",
+        "tresc": "This is ___ film I've ever seen.",
+        "odp": [
+          "the worse",
+          "the worst",
+          "worst",
+          "the most bad"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. the worst",
+        "tresc": "Stopień najwyższy → **the worst**. Worse to stopień wyższy."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Uzupełnij lukę",
+        "tresc": "Today is ___ (hot) than yesterday."
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "hotter",
+        "tresc": "Krótki przymiotnik → -er. Spółgłoska po krótkiej samogłosce się **podwaja**: hot → hotter."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Popraw błąd",
+        "tresc": "My new phone is very better than the old one."
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "…is **much better** than the old one.",
+        "tresc": "Przed stopniem wyższym: **much / far / a lot**, nie very."
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "typ": "lekcja",
+    "dzial": "Relative Clauses",
+    "temat": "Zdania względne: who, which, whose…",
+    "opis": "Który, która, którego – jak to powiedzieć po angielsku: who, which, that, whose, where.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #50",
+        "tytul": "Który? **who, which czy that?**",
+        "pod": "Zdania względne – podstawy 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Który zaimek?",
+        "punkty": [
+          "**who** – ludzie",
+          "**which** – rzeczy, zwierzęta",
+          "**that** – ludzie i rzeczy",
+          "**whose** – czyj, którego",
+          "**where** – gdzie (miejsce)"
+        ],
+        "numeruj": false
+      },
+      {
+        "t": "punkty",
+        "tytul": "Przykłady",
+        "punkty": [
+          "The girl **who** sits next to me is from Gdynia.",
+          "Dziewczyna, która siedzi obok mnie, jest z Gdyni.",
+          "The town **where** I was born is small.",
+          "Miasto, w którym się urodziłem, jest małe."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "whose = czyj",
+        "punkty": [
+          "That's the boy **whose** dad is a pilot.",
+          "To chłopak, którego tata jest pilotem."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Typowe błędy ⚠️",
+        "punkty": [
+          "❌ The man which… → ✅ The man **who**…",
+          "❌ The film what I saw → ✅ The film **that** I saw",
+          "❌ the boy who his dad… → ✅ the boy **whose** dad…"
+        ],
+        "numeruj": false,
+        "uwaga": "**what** nie znaczy „który”!"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "typ": "lekcja",
+    "dzial": "Relative Clauses",
+    "temat": "Defining vs non-defining",
+    "opis": "Kiedy przecinki, kiedy that i kiedy można pominąć zaimek w zdaniu względnym.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #51",
+        "tytul": "Przecinek przed which? **Nie zawsze!**",
+        "pod": "Dwa rodzaje zdań względnych 👉"
+      },
+      {
+        "t": "porownanie",
+        "tytul": "Dwa rodzaje",
+        "lewa": {
+          "naglowek": "defining – niezbędne",
+          "punkty": [
+            "bez przecinków",
+            "można **that**",
+            "Students **who** study regularly pass."
+          ]
+        },
+        "prawa": {
+          "naglowek": "non-defining – dodatkowe",
+          "punkty": [
+            "**z przecinkami**",
+            "**nie** można that",
+            "My brother, **who** lives in Oslo, is a nurse."
+          ]
+        }
+      },
+      {
+        "t": "punkty",
+        "tytul": "Po polsku vs po angielsku",
+        "punkty": [
+          "Po polsku przecinek przed „który” jest **zawsze**",
+          "Po angielsku – **tylko** przy informacji dodatkowej"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Kiedy można pominąć zaimek?",
+        "punkty": [
+          "Gdy jest dopełnieniem: The book **(that)** I'm reading is great.",
+          "Gdy jest podmiotem – **nie**: The man **who** lives here…"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "which = co (całe zdanie)",
+        "punkty": [
+          "He passed the exam, **which** surprised everyone.",
+          "Zdał egzamin, co wszystkich zaskoczyło."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Typowe błędy ⚠️",
+        "punkty": [
+          "❌ My mum, that is a teacher, … → ✅ My mum, **who** is a teacher, …",
+          "❌ He failed, what was sad → ✅ He failed, **which** was sad"
+        ],
+        "numeruj": false
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "typ": "quiz",
+    "dzial": "Relative Clauses",
+    "temat": "Quiz: zdania względne",
+    "opis": "who, which, whose czy where? Trzy zadania ze zdań względnych.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "QUIZ 🧠",
+        "tytul": "who, which czy **whose?**",
+        "pod": "Zdania względne – 3 zadania 👉"
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Wybierz poprawną formę",
+        "tresc": "That's the man ___ car was stolen.",
+        "odp": [
+          "who",
+          "which",
+          "whose",
+          "that"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "C. whose",
+        "tresc": "Czyj samochód? → **whose**."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Wybierz poprawną formę",
+        "tresc": "Warsaw, ___ is the capital of Poland, lies on the Vistula.",
+        "odp": [
+          "that",
+          "which",
+          "where",
+          "who"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. which",
+        "tresc": "Informacja dodatkowa (przecinki) → **which**. W takim zdaniu nie ma that."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Popraw błąd",
+        "tresc": "The hotel where we stayed in was lovely."
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "The hotel **where we stayed** was lovely.",
+        "tresc": "where = in which, więc **in** jest zbędne. Można też: the hotel **(that) we stayed in**."
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "typ": "lekcja",
+    "dzial": "Question Tags",
+    "temat": "Question tags",
+    "opis": "„…, prawda?” po angielsku – jak budować question tags i gdzie są pułapki.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #53",
+        "tytul": "…, isn't it? **Nie zawsze!**",
+        "pod": "Question tags bez błędów 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Zasada",
+        "punkty": [
+          "Twierdzenie → tag **przeczący**: You're tired, **aren't you**?",
+          "Przeczenie → tag **twierdzący**: She doesn't like tea, **does she**?",
+          "Po polsku: „…, prawda?” / „…, nie?”"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Operator z czasu zdania",
+        "punkty": [
+          "He plays tennis, **doesn't he**?",
+          "They went home, **didn't they**?",
+          "You've finished, **haven't you**?",
+          "She can swim, **can't she**?"
+        ],
+        "numeruj": false
+      },
+      {
+        "t": "punkty",
+        "tytul": "Wyjątki",
+        "punkty": [
+          "I'm right, **aren't I**?",
+          "Let's go, **shall we**?",
+          "Open the door, **will you**?"
+        ],
+        "numeruj": false
+      },
+      {
+        "t": "punkty",
+        "tytul": "Typowe błędy ⚠️",
+        "punkty": [
+          "❌ She's nice, isn't it? → ✅ …, **isn't she**?",
+          "❌ You like it, isn't it? → ✅ …, **don't you**?",
+          "❌ He went home, wasn't he? → ✅ …, **didn't he**?"
+        ],
+        "numeruj": false,
+        "uwaga": "W tagu **zaimek** (she, he, they), nie imię."
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "typ": "lekcja",
+    "dzial": "Grammar",
+    "temat": "used to / be used to / get used to",
+    "opis": "Kiedyś, jestem przyzwyczajony, przyzwyczajam się – trzy konstrukcje, które łatwo pomylić.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #54",
+        "tytul": "Used to ≠ **be used to**",
+        "pod": "Trzy konstrukcje, trzy znaczenia 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "used to + bezokolicznik = kiedyś",
+        "punkty": [
+          "I **used to play** football. – Kiedyś grałem w piłkę (już nie).",
+          "I **didn't use to** like fish. – Kiedyś nie lubiłem ryb.",
+          "**Did** you **use to** live here?"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "be used to + -ing = być przyzwyczajonym",
+        "punkty": [
+          "I**'m used to getting** up early.",
+          "Jestem przyzwyczajony do wczesnego wstawania."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "get used to + -ing = przyzwyczajać się",
+        "punkty": [
+          "You**'ll get used to living** alone.",
+          "Przyzwyczaisz się do mieszkania samemu."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Typowe błędy ⚠️",
+        "punkty": [
+          "❌ I use to play (o przeszłości) → ✅ I **used to** play",
+          "❌ I'm used to get up → ✅ I'm used to **getting** up",
+          "❌ I didn't used to → ✅ I didn't **use** to"
+        ],
+        "numeruj": false,
+        "uwaga": "W be/get used to „to” jest przyimkiem → **-ing**."
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "typ": "quiz",
+    "dzial": "Grammar",
+    "temat": "Quiz: question tags i used to",
+    "opis": "Question tags i used to – trzy zadania z ostatnich lekcji.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "QUIZ 🧠",
+        "tytul": "…, haven't you? **Sprawdź się**",
+        "pod": "Question tags i used to – 3 zadania 👉"
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Wybierz poprawną formę",
+        "tresc": "You've been to London, ___?",
+        "odp": [
+          "haven't you",
+          "didn't you",
+          "don't you",
+          "aren't you"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "A. haven't you",
+        "tresc": "Present Perfect (you **have** been) → tag z **haven't**."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Wybierz poprawną formę",
+        "tresc": "When I was a child, I ___ climb trees.",
+        "odp": [
+          "am used to",
+          "used to",
+          "was used to",
+          "get used to"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. used to",
+        "tresc": "Dawny zwyczaj, którego już nie ma → **used to + bezokolicznik**."
+      },
+      {
+        "t": "pytanie",
+        "tytul": "Popraw błąd",
+        "tresc": "I'm not used to wake up so early."
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "I'm not used to **waking** up so early.",
+        "tresc": "Po **be used to** → forma **-ing**."
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "typ": "lekcja",
+    "dzial": "Phrasal Verbs",
+    "temat": "Phrasal verbs: codzienne",
+    "opis": "Pięć phrasal verbs, które przydadzą się na każdej części matury.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #56",
+        "tytul": "5 phrasal verbs **na co dzień**",
+        "pod": "Paczka nr 1 – zapisz 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "give up – rzucić, poddać się",
+        "punkty": [
+          "I **gave up** smoking. – Rzuciłem palenie.",
+          "Don't **give up**! – Nie poddawaj się!"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "look after – opiekować się",
+        "punkty": [
+          "She **looks after** her little brother.",
+          "Opiekuje się młodszym bratem."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "find out – dowiedzieć się",
+        "punkty": [
+          "I **found out** the truth. – Dowiedziałem się prawdy."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "put off – odkładać na później",
+        "punkty": [
+          "Stop **putting off** your homework!",
+          "Przestań odkładać pracę domową!"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "turn down – odrzucić, ściszyć",
+        "punkty": [
+          "He **turned down** the job offer. – Odrzucił ofertę pracy.",
+          "**Turn** the music **down**! – Ścisz muzykę!"
+        ],
+        "uwaga": "Z zaimkiem: turn **it** down (❌ turn down it), ale look after **her**."
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "typ": "lekcja",
+    "dzial": "Phrasal Verbs",
+    "temat": "Phrasal verbs: szkoła i nauka",
+    "opis": "Pięć phrasal verbs o nauce – idealne do wypowiedzi o szkole.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "ENGLISH #57",
+        "tytul": "5 phrasal verbs **o szkole**",
+        "pod": "Paczka nr 2 – zapisz 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "catch up – nadrobić zaległości",
+        "punkty": [
+          "I was ill, so I have to **catch up**.",
+          "Chorowałem, więc muszę nadrobić zaległości."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "fall behind – zostać w tyle",
+        "punkty": [
+          "Don't **fall behind** with your work.",
+          "Nie zostawaj w tyle z nauką."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "hand in – oddać (pracę)",
+        "punkty": [
+          "**Hand in** your essays on Friday.",
+          "Oddajcie wypracowania w piątek."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "look up – sprawdzić (np. w słowniku)",
+        "punkty": [
+          "**Look up** the word in a dictionary.",
+          "Sprawdź to słowo w słowniku."
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "go over – przejrzeć, powtórzyć",
+        "punkty": [
+          "Let's **go over** the material before the test.",
+          "Powtórzmy materiał przed sprawdzianem."
+        ]
+      }
+    ]
   }
 ]
