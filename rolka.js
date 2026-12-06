@@ -80,4 +80,10 @@ fs.writeFileSync(`${TMP}/lista.txt`, segmenty.join("\n"));
 const wyj = `${out}/rolka_${nr3(id)}.mp4`;
 execFileSync(FFMPEG, ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", `${TMP}/lista.txt`, "-c", "copy", "-movflags", "+faststart", path.resolve(wyj)]);
 fs.rmSync(TMP, { recursive: true, force: true });
+// miniaturka (okładka rolki) 1080x1920: pierwszy slajd na rozmytym tle, jak w filmie
+const okladka = `${out}/rolka_${nr3(id)}_okladka.jpg`;
+execFileSync(FFMPEG, ["-y", "-loglevel", "error", "-i", `${out}/${nr3(id)}_1.jpg`, "-filter_complex",
+  "[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=28:2,eq=brightness=-0.12[tlo];[b]scale=1080:1350[fg];[tlo][fg]overlay=0:285",
+  "-frames:v", "1", "-q:v", "2", path.resolve(okladka)]);
 console.log("✔ " + wyj);
+console.log("✔ " + okladka);

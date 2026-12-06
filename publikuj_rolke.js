@@ -37,10 +37,12 @@ for (const p of przedmioty) {
   fs.mkdirSync(STAN_R, { recursive: true });
   const wczytaj = (k) => fs.readdirSync(k).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(fs.readFileSync(`${k}/${f}`, "utf8")));
   const karuzele = wczytaj(STAN), rolki = wczytaj(STAN_R);
-  if (AUTO && rolki.some((r) => r.dzien === dzis)) { if (!PLAN) console.log(`${p}: dzisiejsza rolka już wyszła.`); continue; }
+  if (AUTO && rolki.some((r) => r.dzien === dzis && r.godz === godz)) { if (!PLAN) console.log(`${p}: rolka o ${godz} już wyszła.`); continue; }
   const posty = JSON.parse(fs.readFileSync(`tresci/${p}.json`, "utf8"));
-  const post = posty.find((x) => x.typ === "lekcja" && karuzele.some((k) => k.id === x.id) && !rolki.some((r) => r.id === x.id));
-  if (!post) { if (!PLAN) console.log(`${p}: brak lekcji na rolkę (najpierw muszą wyjść karuzele).`); continue; }
+  // najpierw lekcje, które już wyszły jako karuzele, potem kolejne posty z kolejki
+  const wolne = posty.filter((x) => !rolki.some((r) => r.id === x.id));
+  const post = wolne.find((x) => x.typ === "lekcja" && karuzele.some((k) => k.id === x.id)) || wolne.find((x) => x.typ === "lekcja") || wolne[0];
+  if (!post) { if (!PLAN) console.log(`${p}: brak postów na rolkę.`); continue; }
   if (PLAN) { console.log(`${p} ${post.id}`); continue; }
   const plik = `output/${p}/rolka_${nr3(post.id)}.mp4`;
   if (!fs.existsSync(plik)) { console.log(`${p}: brak pliku ${plik}`); blad = true; continue; }
@@ -49,7 +51,7 @@ for (const p of przedmioty) {
   console.log(`${p}: rolka z #${post.id} „${post.temat}”\n${BASE}/${p}/rolka_${nr3(post.id)}.mp4`);
   if (TEST) continue;
   try {
-    const { id: k } = await api(TOKEN, `${IG}/media`, { media_type: "REELS", video_url: `${BASE}/${p}/rolka_${nr3(post.id)}.mp4`, caption: tekst, share_to_feed: "true" });
+    const { id: k } = await api(TOKEN, `${IG}/media`, { media_type: "REELS", video_url: `${BASE}/${p}/rolka_${nr3(post.id)}.mp4`, cover_url: `${BASE}/${p}/rolka_${nr3(post.id)}_okladka.jpg`, caption: tekst, share_to_feed: "true" });
     for (let i = 0; ; i++) {
       const { status_code } = await api(TOKEN, k, { fields: "status_code" }, "GET");
       if (status_code === "FINISHED") break;
@@ -57,7 +59,7 @@ for (const p of przedmioty) {
       await new Promise((r) => setTimeout(r, 10000));
     }
     const { id: media } = await api(TOKEN, `${IG}/media_publish`, { creation_id: k });
-    fs.writeFileSync(`${STAN_R}/${nr3(post.id)}.json`, JSON.stringify({ id: post.id, media, dzien: dzis, data: teraz.toISOString() }, null, 2));
+    fs.writeFileSync(`${STAN_R}/${nr3(post.id)}.json`, JSON.stringify({ id: post.id, media, dzien: dzis, godz, data: teraz.toISOString() }, null, 2));
     console.log(`✅ ${p}: rolka #${post.id} opublikowana (media ${media})`);
   } catch (e) { blad = true; console.log(`❌ ${p}: ${e.message}`); }
 }
