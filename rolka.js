@@ -48,15 +48,29 @@ const TMP = `.tmp/rolka_${p}_${id}`;
 fs.rmSync(TMP, { recursive: true, force: true });
 fs.mkdirSync(TMP, { recursive: true });
 const out = `output/${p}`;
-const slajdy = [...post.slajdy.filter((s) => s.t !== "koniec"), { t: "koniec" }];
+const wszystkie = [...post.slajdy.filter((s) => s.t !== "koniec"), { t: "koniec" }].map((sl, n) => ({ sl, n }));
+const koniec = wszystkie[wszystkie.length - 1];
+const quiz = post.typ === "quiz";
+// krótka rolka (ok. 20–35 s): okładka + to, co się zmieści; quiz = jedno pytanie bez odpowiedzi (ludzie odpowiadają w komentarzach)
+const LIMIT = 22;
+const kolejka = quiz ? [wszystkie[0], wszystkie.find((x) => x.sl.t === "pytanie")] : wszystkie.slice(0, -1);
+// mocny początek – pierwsze 2 sekundy decydują, czy ktoś zostanie
+const HAKI = quiz
+  ? ["Sprawdź się. Masz pięć sekund.", "Zdasz to pytanie? Sprawdźmy.", "Tylko jedno pytanie. Dasz radę?"]
+  : ["Na tym myli się wielu maturzystów.", "To może być na maturze. Zapamiętaj w pół minuty.", "Pół minuty i masz to w głowie.", "Zapisz, zanim zapomnisz.", "Tego nie możesz nie wiedzieć na maturze."];
+const hak = HAKI[id % HAKI.length];
+const konto = PRZEDMIOTY[p].handle.replace("@", "").replace(/\./g, " kropka ");
 const segmenty = [];
+let razem = 0;
 
-for (let n = 0; n < slajdy.length; n++) {
+for (let i = 0; i <= kolejka.length; i++) {
+  const ostatni = i === kolejka.length || (i > 1 && razem >= LIMIT);
+  const { sl, n } = ostatni ? koniec : kolejka[i];
   const img = `${out}/${nr3(id)}_${n + 1}.jpg`;
   if (!fs.existsSync(img)) throw new Error(`brak slajdu ${img} – najpierw node render.js ${p} --id ${id}`);
-  const tekst = slajdy[n].t === "koniec"
-    ? `Zapisz ten post na powtórkę i obserwuj ${PRZEDMIOTY[p].handle.replace("@", "").replace(/\./g, " kropka ")}.`
-    : narracja(slajdy[n]);
+  const tekst = ostatni
+    ? (quiz ? "A, B czy C? Napisz w komentarzu! Odpowiedź znajdziesz w karuzeli na profilu." : "Całość w karuzeli na profilu.") + ` Zapisz i obserwuj ${konto}.`
+    : (i === 0 ? hak + " " + zdanie(sl.tytul) : narracja(sl));
   fs.writeFileSync(`${TMP}/t${n}.txt`, tekst);
   execFileSync(PYTHON, ["lektor.py", `${TMP}/t${n}.txt`, `${TMP}/a${n}.mp3`, `${TMP}/w${n}.json`, GLOS], { stdio: "inherit" });
   const slowa = JSON.parse(fs.readFileSync(`${TMP}/w${n}.json`, "utf8"));
@@ -74,8 +88,11 @@ for (let n = 0; n < slajdy.length; n++) {
     "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30", "-c:a", "aac", "-b:a", "128k", "-ac", "2",
     `${TMP}/s${n}.mp4`]);
   segmenty.push(`file 's${n}.mp4'`);
+  razem += dl;
   console.log(`slajd ${n + 1}: ${dl.toFixed(1)} s – ${tekst.slice(0, 70)}…`);
+  if (ostatni) break;
 }
+console.log(`długość rolki: ${razem.toFixed(1)} s`);
 fs.writeFileSync(`${TMP}/lista.txt`, segmenty.join("\n"));
 const wyj = `${out}/rolka_${nr3(id)}.mp4`;
 execFileSync(FFMPEG, ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", `${TMP}/lista.txt`, "-c", "copy", "-movflags", "+faststart", path.resolve(wyj)]);

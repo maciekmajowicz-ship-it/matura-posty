@@ -47,7 +47,10 @@ for (const p of przedmioty) {
   const plik = `output/${p}/rolka_${nr3(post.id)}.mp4`;
   if (!fs.existsSync(plik)) { console.log(`${p}: brak pliku ${plik}`); blad = true; continue; }
   const c = PRZEDMIOTY[p];
-  const tekst = `${c.emoji} ${post.temat} – w minutę z lektorem 🎧\n\n${post.opis || ""}\n\n🔖 Zapisz na powtórkę\n📤 Wyślij komuś, kto też zdaje\n➕ Obserwuj ${c.handle} – codziennie kolejny temat\n\n${c.hashtagi} #reels`;
+  const pytanie = post.typ === "quiz"
+    ? "💬 A, B czy C? Napisz w komentarzu, zanim sprawdzisz odpowiedź w karuzeli na profilu!"
+    : "💬 Wiedziałeś/aś? Napisz w komentarzu, jaki temat zrobić następny!";
+  const tekst = `${c.emoji} ${post.temat} 🎧\n\n${post.opis || ""}\n\n${pytanie}\n\n🔖 Zapisz na powtórkę\n📤 Wyślij komuś, kto też zdaje\n➕ Obserwuj ${c.handle} – codziennie kolejny temat\n\n${c.hashtagi} #reels`;
   console.log(`${p}: rolka z #${post.id} „${post.temat}”\n${BASE}/${p}/rolka_${nr3(post.id)}.mp4`);
   if (TEST) continue;
   try {

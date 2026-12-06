@@ -29,5 +29,5 @@ export const PRZEDMIOTY = {
 // Godziny publikacji (czas polski) – co 2 godziny od 8 do 20.
 export const GODZINY = [8, 10, 12, 14, 16, 18, 20];
 
-// Rolki (Reels) z lektorem – o podanych godzinach (czas PL), w nieparzyste godziny między karuzelami.
-export const ROLKI = { polski: [9, 11, 13, 15, 17, 19] };
+// Rolki (Reels) z lektorem – o podanych godzinach (czas PL), 3 dobre krótkie rolki dziennie (lepsze niż dużo słabych).
+export const ROLKI = { polski: [11, 15, 19] };
