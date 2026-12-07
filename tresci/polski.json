@@ -3262,5 +3262,1172 @@
         ]
       }
     ]
+  },
+  {
+    "id": 58,
+    "typ": "lekcja",
+    "dzial": "Romantyzm",
+    "temat": "„Dziady” cz. III – geneza i Prolog",
+    "opis": "Skąd wzięła się III część „Dziadów” i jak Gustaw zmienia się w Konrada.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #38",
+        "tytul": "Gustaw umarł, **narodził się Konrad**",
+        "pod": "„Dziady” cz. III – od czego zacząć 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Podstawowe fakty",
+        "punkty": [
+          "Autor: **Adam Mickiewicz**, powstały w Dreźnie w **1832**",
+          "Napisane po upadku **powstania listopadowego**",
+          "Tło: proces **filomatów i filaretów** w Wilnie (1823–1824)",
+          "Wróg: senator **Nowosilcow**"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Prolog",
+        "punkty": [
+          "Więzień w celi dawnego klasztoru **bazylianów** w Wilnie",
+          "Pisze na ścianie: Gustaw **umarł**, narodził się **Konrad**",
+          "Data: **1 listopada 1823**"
+        ]
+      },
+      {
+        "t": "porownanie",
+        "tytul": "Przemiana bohatera",
+        "lewa": {
+          "naglowek": "Gustaw (cz. IV)",
+          "punkty": [
+            "Nieszczęśliwy **kochanek**",
+            "Cierpi z powodu miłości",
+            "Myśli o sobie"
+          ]
+        },
+        "prawa": {
+          "naglowek": "Konrad (cz. III)",
+          "punkty": [
+            "**Patriota**, poeta",
+            "Cierpi za **naród**",
+            "Walczy o ojczyznę"
+          ]
+        }
+      },
+      {
+        "t": "punkty",
+        "tytul": "Co warto zapamiętać",
+        "punkty": [
+          "Miłość prywatna ustępuje **miłości do ojczyzny**",
+          "Dramat łączy sceny realistyczne i **fantastyczne**"
+        ],
+        "uwaga": "Przemiana Gustawa w Konrada to dobry argument w temacie **dojrzewania** bohatera."
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "typ": "lekcja",
+    "dzial": "Romantyzm",
+    "temat": "Wielka Improwizacja",
+    "opis": "Konrad rzuca wyzwanie Bogu. Najsłynniejszy monolog polskiego romantyzmu w pigułce.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #39",
+        "tytul": "Poeta, który **wyzwał Boga**",
+        "pod": "Wielka Improwizacja 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Sytuacja",
+        "punkty": [
+          "Scena **II** „Dziadów” cz. III",
+          "Konrad **sam w celi**, w natchnieniu",
+          "Czuje się **największym poetą** – równym Bogu"
+        ]
+      },
+      {
+        "t": "cytat",
+        "cytat": "Ja i ojczyzna to jedno.\nNazywam się Milijon – bo za milijony\nKocham i cierpię katusze.",
+        "autor": "A. Mickiewicz, „Dziady” cz. III",
+        "opis": "Konrad utożsamia się z **cierpiącym narodem**."
+      },
+      {
+        "t": "punkty",
+        "tytul": "Czego chce Konrad?",
+        "punkty": [
+          "Żąda od Boga **„rządu dusz”** – władzy nad ludźmi",
+          "Chce uszczęśliwić naród **siłą uczucia**",
+          "Zarzuca Bogu, że jest **mądrością**, a nie miłością"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Finał i interpretacja",
+        "punkty": [
+          "Konrad prawie nazywa Boga carem – **„Carem!”** dopowiada diabeł",
+          "Bohater **mdleje**; ratują go egzorcyzmy **księdza Piotra**",
+          "Bunt to **prometeizm**, ale też grzech **pychy**"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "typ": "lekcja",
+    "dzial": "Romantyzm",
+    "temat": "„Dziady” cz. III – cierpienie narodu",
+    "opis": "Martyrologia, Widzenie księdza Piotra i Salon warszawski – jak Mickiewicz pokazuje naród pod zaborami.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #40",
+        "tytul": "Naród, który **cierpi za innych**",
+        "pod": "Martyrologia i mesjanizm w „Dziadach” 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Martyrologia młodzieży",
+        "punkty": [
+          "**Sobolewski** opowiada o wywożeniu więźniów kibitkami",
+          "**Cichowski** – po latach śledztwa wraca odmieniony",
+          "**Pani Rollison** – niewidoma matka walczy o uwięzionego syna"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Widzenie księdza Piotra",
+        "punkty": [
+          "Pokorny **bernardyn** – przeciwieństwo pysznego Konrada",
+          "Widzi Polskę jako **ukrzyżowanego Chrystusa**",
+          "Zapowiedź wybawcy: „a imię jego **czterdzieści i cztery**”"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Mesjanizm",
+        "punkty": [
+          "Cierpienie Polski ma **sens**",
+          "Polska jak Chrystus – cierpi za **inne narody**",
+          "Jej zmartwychwstanie przyniesie **wolność** innym"
+        ]
+      },
+      {
+        "t": "porownanie",
+        "tytul": "Salon warszawski",
+        "lewa": {
+          "naglowek": "Przy stoliku",
+          "punkty": [
+            "**Arystokracja**",
+            "Mówi po francusku",
+            "Obojętna na losy kraju"
+          ]
+        },
+        "prawa": {
+          "naglowek": "Przy drzwiach",
+          "punkty": [
+            "**Młodzież** patriotyczna",
+            "Mówi o prześladowaniach",
+            "Gotowa do walki"
+          ]
+        },
+        "uwaga": "Społeczeństwo jest **podzielone** – to ważny wniosek tej sceny."
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "typ": "quiz",
+    "dzial": "Romantyzm",
+    "temat": "Quiz: „Dziady”",
+    "opis": "Trzy pytania z „Dziadów” cz. II i III. Sprawdź, ile zapamiętałeś.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "QUIZ 🧠",
+        "tytul": "„Dziady” – **sprawdź się**",
+        "pod": "3 pytania, odpowiedzi w środku 👉"
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Kto w „Dziadach” cz. II prosi o dwa ziarnka gorczycy?",
+        "odp": [
+          "Zły Pan",
+          "pasterka Zosia",
+          "Józio i Rózia",
+          "Guślarz"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "C. Józio i Rózia",
+        "tresc": "Nie zaznali **goryczy**, więc nie mogą trafić do nieba."
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Czego Konrad żąda od Boga w Wielkiej Improwizacji?",
+        "odp": [
+          "przebaczenia",
+          "„rządu dusz”",
+          "wolności dla siebie",
+          "powrotu do Wilna"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. „rządu dusz”",
+        "tresc": "Chce **władzy nad ludźmi**, by uszczęśliwić naród."
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Jak nazywamy ideę Polski jako „Chrystusa narodów”?",
+        "odp": [
+          "prometeizm",
+          "wallenrodyzm",
+          "mesjanizm",
+          "humanizm"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "C. mesjanizm",
+        "tresc": "Wyraża ją **Widzenie księdza Piotra**."
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "typ": "lekcja",
+    "dzial": "Język",
+    "temat": "Wers, rym, strofa i sonet",
+    "opis": "Podstawy wersyfikacji, które przydają się przy każdym wierszu – i budowa sonetu.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "JĘZYK #8",
+        "tytul": "Jak **zbudowany** jest wiersz?",
+        "pod": "Wersyfikacja w minutę 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Podstawowe pojęcia",
+        "punkty": [
+          "**Wers** – jedna linijka wiersza",
+          "**Strofa** – grupa wersów (zwrotka)",
+          "**Rym** – podobne brzmienie końcówek wersów",
+          "**Refren** – powtarzany wers lub strofa"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Ile sylab?",
+        "punkty": [
+          "W wierszu **sylabicznym** każdy wers ma tyle samo sylab",
+          "**Trzynastozgłoskowiec** – 13 sylab w wersie",
+          "Nim napisano „**Pana Tadeusza**”"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Sonet",
+        "punkty": [
+          "**14 wersów**",
+          "Dwie strofy **4-wersowe** i dwie **3-wersowe**",
+          "Zwykle: najpierw **opis**, potem **refleksja**",
+          "Pochodzi z **Włoch** (Petrarka)"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Wiersz wolny",
+        "punkty": [
+          "Brak stałej liczby sylab i **brak rymów**",
+          "Typowy dla poezji **XX wieku**"
+        ],
+        "uwaga": "Przy analizie nie wystarczy nazwać budowy – napisz, **co z niej wynika**."
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "typ": "lekcja",
+    "dzial": "Romantyzm",
+    "temat": "„Sonety krymskie”",
+    "opis": "Pielgrzym na Krymie i tęsknota za Litwą. „Stepy akermańskie” w pigułce.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #41",
+        "tytul": "Tęsknota w **14 wersach**",
+        "pod": "„Sonety krymskie” Mickiewicza 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Podstawowe fakty",
+        "punkty": [
+          "Autor: **Adam Mickiewicz**, wyd. **1826** w Moskwie",
+          "Cykl **18 sonetów** z podróży po Krymie",
+          "Bohater: **Pielgrzym** – wygnaniec z ojczyzny",
+          "Pierwszy sonet: „**Stepy akermańskie**”"
+        ]
+      },
+      {
+        "t": "cytat",
+        "cytat": "Wpłynąłem na suchego przestwór oceanu,\nWóz nurza się w zieloność i jak łódka brodzi",
+        "autor": "A. Mickiewicz, „Stepy akermańskie”",
+        "opis": "Step jak **morze** – to rozbudowana metafora."
+      },
+      {
+        "t": "cytat",
+        "cytat": "Jedźmy, nikt nie woła.",
+        "autor": "A. Mickiewicz, „Stepy akermańskie”",
+        "opis": "Pielgrzym wsłuchuje się w ciszę, ale z **Litwy** nikt go nie wzywa."
+      },
+      {
+        "t": "punkty",
+        "tytul": "Motywy cyklu",
+        "punkty": [
+          "**Tęsknota** za ojczyzną i samotność wygnańca",
+          "Potęga **natury** – stepy, góry, morze",
+          "**Orient** – egzotyka Wschodu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "typ": "lekcja",
+    "dzial": "Romantyzm",
+    "temat": "„Pan Tadeusz” – podstawy",
+    "opis": "Epopeja narodowa w pigułce: kiedy, gdzie i o czym.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #42",
+        "tytul": "Litwo! **Ojczyzno moja!**",
+        "pod": "„Pan Tadeusz” – to musisz wiedzieć 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Podstawowe fakty",
+        "punkty": [
+          "Autor: **Adam Mickiewicz**, wyd. **1834** w Paryżu",
+          "**Epopeja narodowa**, 12 ksiąg",
+          "Pisany **trzynastozgłoskowcem**",
+          "Akcja: **Litwa, 1811–1812**, Soplicowo"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "O czym to jest?",
+        "punkty": [
+          "Spór **Sopliców i Horeszków** o zamek",
+          "Miłość **Tadeusza i Zosi**",
+          "Oczekiwanie na **Napoleona** i wojnę z Rosją",
+          "Obraz **szlacheckiego** świata, który odchodzi"
+        ]
+      },
+      {
+        "t": "cytat",
+        "cytat": "Litwo! Ojczyzno moja! ty jesteś jak zdrowie;\nIle cię trzeba cenić, ten tylko się dowie,\nKto cię stracił.",
+        "autor": "A. Mickiewicz, „Pan Tadeusz”",
+        "opis": "**Inwokacja** – apostrofa do ojczyzny pisana na emigracji."
+      },
+      {
+        "t": "punkty",
+        "tytul": "Pełny tytuł",
+        "punkty": [
+          "„Pan Tadeusz, czyli **Ostatni zajazd na Litwie**”",
+          "**Zajazd** – zbrojne wymuszenie wyroku przez szlachtę"
+        ],
+        "uwaga": "Słowo „ostatni” sugeruje, że to obraz **świata, który znika**."
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "typ": "quiz",
+    "dzial": "Romantyzm",
+    "temat": "Quiz: sonety i „Pan Tadeusz”",
+    "opis": "Wersyfikacja, „Sonety krymskie” i „Pan Tadeusz” – trzy szybkie pytania.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "QUIZ 🧠",
+        "tytul": "Ile **pamiętasz**?",
+        "pod": "Sonety i „Pan Tadeusz” 👉"
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Ile wersów ma sonet?",
+        "odp": [
+          "12",
+          "13",
+          "14",
+          "16"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "C. 14",
+        "tresc": "Dwie strofy **4-wersowe** + dwie **3-wersowe**."
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Kim jest bohater „Sonetów krymskich”?",
+        "odp": [
+          "Konrad",
+          "Pielgrzym",
+          "Gustaw",
+          "Mirza"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. Pielgrzym",
+        "tresc": "To **wygnaniec** tęskniący za Litwą."
+      },
+      {
+        "t": "pytanie",
+        "tresc": "W jakich latach toczy się akcja „Pana Tadeusza”?",
+        "odp": [
+          "1794–1795",
+          "1807–1808",
+          "1811–1812",
+          "1830–1831"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "C. 1811–1812",
+        "tresc": "Szlachta czeka na **Napoleona** i wojnę z Rosją."
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "typ": "lekcja",
+    "dzial": "Romantyzm",
+    "temat": "„Pan Tadeusz” – Jacek Soplica",
+    "opis": "Zabójca, który stał się bohaterem. Historia Jacka Soplicy, czyli księdza Robaka.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #43",
+        "tytul": "Zabójca, który **odkupił winę**",
+        "pod": "Jacek Soplica, czyli ksiądz Robak 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Młody Jacek",
+        "punkty": [
+          "Zawadiaka, zakochany w **Ewie**, córce Stolnika **Horeszki**",
+          "Stolnik nie zgadza się na ślub",
+          "W czasie ataku Rosjan na zamek Jacek **zabija Stolnika**"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Przemiana",
+        "punkty": [
+          "Zostaje zakonnikiem – **księdzem Robakiem**",
+          "Jako **emisariusz** przygotowuje powstanie na Litwie",
+          "Na polowaniu ratuje **Tadeusza i Hrabiego** przed niedźwiedziem"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Spowiedź i śmierć",
+        "punkty": [
+          "Przed śmiercią **wyznaje** prawdę Gerwazemu",
+          "Gerwazy mu **przebacza**",
+          "W ostatniej księdze zostaje **pośmiertnie** uhonorowany"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Jak użyć na maturze?",
+        "punkty": [
+          "**Wina i odkupienie**",
+          "**Przemiana** bohatera",
+          "**Patriotyzm** jako sposób zadośćuczynienia"
+        ],
+        "uwaga": "Jacek jest ojcem **Tadeusza** – a ten nic o tym nie wie aż do końca."
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "typ": "lekcja",
+    "dzial": "Romantyzm",
+    "temat": "„Pan Tadeusz” – świat szlachty",
+    "opis": "Grzybobranie, koncert Jankiela i polonez – jak Mickiewicz utrwalił polską tradycję.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #44",
+        "tytul": "Świat, którego **już nie ma**",
+        "pod": "Tradycja w „Panu Tadeuszu” 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Obyczaje szlacheckie",
+        "punkty": [
+          "**Grzybobranie**, polowanie na niedźwiedzia",
+          "**Koncert Wojskiego** na rogu",
+          "**Uczty** i ceremoniał przy stole"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Ważne postacie",
+        "punkty": [
+          "**Sędzia** – gospodarz Soplicowa, dba o obyczaj",
+          "**Gerwazy** – klucznik Horeszków, wierny dawnym panom",
+          "**Hrabia** – zapatrzony w romantyczne mody",
+          "**Jankiel** – Żyd i polski patriota"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Koncert Jankiela",
+        "punkty": [
+          "Gra na **cymbałach** w ostatniej księdze",
+          "Melodie opowiadają **dzieje Polski**: od Konstytucji 3 Maja do Legionów",
+          "Słuchacze **wzruszają się** – to historia ich życia"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Zakończenie",
+        "punkty": [
+          "Zaręczyny **Tadeusza i Zosi**",
+          "Zapowiadają **uwolnienie chłopów**",
+          "Na koniec wszyscy tańczą **poloneza**"
+        ],
+        "uwaga": "Utwór pokazuje **wady i zalety** szlachty – z humorem i czułością."
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "typ": "lekcja",
+    "dzial": "Język",
+    "temat": "Środki stylistyczne – paczka 3",
+    "opis": "Symbol, alegoria, ironia i peryfraza. Cztery środki, które często mylą się maturzystom.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "JĘZYK #9",
+        "tytul": "Symbol czy **alegoria**?",
+        "pod": "Paczka nr 3 – nie myl ich 👉"
+      },
+      {
+        "t": "porownanie",
+        "tytul": "Symbol vs alegoria",
+        "lewa": {
+          "naglowek": "Symbol",
+          "punkty": [
+            "**Wiele** znaczeń",
+            "Trzeba go interpretować",
+            "np. chochoł w „Weselu”"
+          ]
+        },
+        "prawa": {
+          "naglowek": "Alegoria",
+          "punkty": [
+            "**Jedno**, stałe znaczenie",
+            "Łatwo ją odczytać",
+            "np. lis = **przebiegłość**"
+          ]
+        }
+      },
+      {
+        "t": "punkty",
+        "tytul": "Ironia",
+        "punkty": [
+          "Mówimy coś, a mamy na myśli **coś odwrotnego**",
+          "Służy do **krytyki** i ośmieszenia",
+          "Często w **satyrach** Krasickiego"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Peryfraza (omówienie)",
+        "punkty": [
+          "Zastąpienie nazwy **opisem**",
+          "„**gród Kraka**” = Kraków",
+          "„**srebrny glob**” = Księżyc"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Pamiętaj",
+        "punkty": [
+          "Bajki to królestwo **alegorii**",
+          "W poezji romantycznej i młodopolskiej szukaj **symboli**"
+        ],
+        "uwaga": "Jak zawsze: nazwij środek i dopisz jego **funkcję**."
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "typ": "quiz",
+    "dzial": "Romantyzm",
+    "temat": "Quiz: „Pan Tadeusz” i środki",
+    "opis": "Jacek Soplica, koncert Jankiela i środki stylistyczne – trzy pytania.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "QUIZ 🧠",
+        "tytul": "Soplicowo i **środki**",
+        "pod": "Sprawdź się w 3 pytaniach 👉"
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Pod jakim imieniem ukrywa się Jacek Soplica?",
+        "odp": [
+          "Gerwazy",
+          "ksiądz Robak",
+          "ksiądz Piotr",
+          "Wojski"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. ksiądz Robak",
+        "tresc": "Jako **emisariusz** przygotowuje powstanie."
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Na jakim instrumencie gra Jankiel?",
+        "odp": [
+          "na rogu",
+          "na skrzypcach",
+          "na cymbałach",
+          "na lutni"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "C. na cymbałach",
+        "tresc": "Jego koncert opowiada **dzieje Polski**."
+      },
+      {
+        "t": "pytanie",
+        "tresc": "„Srebrny glob” zamiast „Księżyc” to przykład:",
+        "odp": [
+          "peryfrazy",
+          "oksymoronu",
+          "ironii",
+          "onomatopei"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "A. peryfrazy",
+        "tresc": "Nazwę zastąpiono **opisem**."
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "typ": "lekcja",
+    "dzial": "Romantyzm",
+    "temat": "Dramat romantyczny – cechy",
+    "opis": "Romantycy złamali zasady teatru antycznego. Zobacz, czym dramat romantyczny różni się od tragedii greckiej.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #45",
+        "tytul": "Teatr **bez zasad**?",
+        "pod": "Dramat romantyczny w pigułce 👉"
+      },
+      {
+        "t": "porownanie",
+        "tytul": "Tragedia antyczna vs dramat romantyczny",
+        "lewa": {
+          "naglowek": "Antyk",
+          "punkty": [
+            "Zasada **trzech jedności**",
+            "Tylko poważny ton",
+            "Uporządkowana budowa"
+          ]
+        },
+        "prawa": {
+          "naglowek": "Romantyzm",
+          "punkty": [
+            "Jedności **złamane**",
+            "Tragizm obok komizmu",
+            "Luźne, **otwarte** sceny"
+          ]
+        }
+      },
+      {
+        "t": "punkty",
+        "tytul": "Cechy dramatu romantycznego",
+        "punkty": [
+          "**Synkretyzm** – łączy lirykę, epikę i dramat",
+          "Postacie **fantastyczne**: duchy, anioły, diabły",
+          "Akcja w wielu **miejscach** i czasach",
+          "Zakończenie często **otwarte**"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Przykłady",
+        "punkty": [
+          "„**Dziady**” Mickiewicza",
+          "„**Kordian**” Słowackiego",
+          "„**Nie-Boska komedia**” Krasińskiego"
+        ],
+        "uwaga": "Wzorem dla romantyków był **Szekspir**, nie tragicy greccy."
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "typ": "lekcja",
+    "dzial": "Romantyzm",
+    "temat": "„Kordian” – droga bohatera",
+    "opis": "Od nastolatka bez celu do spiskowca. Pierwsze dwa akty „Kordiana” Słowackiego.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #46",
+        "tytul": "Młody, **zagubiony**, szuka sensu",
+        "pod": "„Kordian” Słowackiego 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Podstawowe fakty",
+        "punkty": [
+          "Autor: **Juliusz Słowacki**, wyd. **1834** (anonimowo)",
+          "Podtytuł: „**Spisek koronacyjny**”",
+          "**Polemika** z III częścią „Dziadów”"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Akt I – młodość",
+        "punkty": [
+          "Kordian ma **15 lat**, cierpi na nudę i melancholię",
+          "Słucha opowieści starego sługi **Grzegorza**",
+          "Kocha starszą od siebie **Laurę**",
+          "Próbuje **popełnić samobójstwo**"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Akt II – podróż po Europie",
+        "punkty": [
+          "**Londyn** – liczy się tylko pieniądz",
+          "**Włochy** – Wioletta kocha jego złoto, nie jego",
+          "**Watykan** – papież nie wspiera walki Polaków"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Wniosek",
+        "punkty": [
+          "Kordian **traci złudzenia** co do świata",
+          "Szuka **idei**, dla której warto żyć"
+        ],
+        "uwaga": "Znajdzie ją na szczycie **Mont Blanc** – o tym w następnym poście."
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "typ": "lekcja",
+    "dzial": "Romantyzm",
+    "temat": "„Kordian” – Mont Blanc i spisek",
+    "opis": "Monolog na Mont Blanc, spisek koronacyjny i klęska bohatera, który nie umiał działać.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #47",
+        "tytul": "Chciał zabić cara. **Nie dał rady**",
+        "pod": "Mont Blanc i spisek koronacyjny 👉"
+      },
+      {
+        "t": "cytat",
+        "cytat": "Jam jest posąg człowieka na posągu świata.",
+        "autor": "J. Słowacki, „Kordian”",
+        "opis": "Na **Mont Blanc** Kordian odnajduje cel: walkę o ojczyznę."
+      },
+      {
+        "t": "cytat",
+        "cytat": "Polska Winkelriedem narodów!",
+        "autor": "J. Słowacki, „Kordian”",
+        "opis": "Polska ma **poświęcić się** dla innych – jak szwajcarski bohater Winkelried."
+      },
+      {
+        "t": "punkty",
+        "tytul": "Akt III – spisek",
+        "punkty": [
+          "Warszawa, **koronacja cara** na króla Polski",
+          "Spiskowcy w podziemiach **katedry**",
+          "**Prezes** sprzeciwia się zabójstwu",
+          "Kordian zgłasza się **sam**"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Klęska",
+        "punkty": [
+          "Pod sypialnią cara dręczą go **Strach i Imaginacja**",
+          "Kordian **mdleje** – nie zabija cara",
+          "Trafia do **szpitala wariatów**, potem przed pluton egzekucyjny"
+        ],
+        "uwaga": "Zakończenie jest **otwarte** – nie wiemy, czy ułaskawienie zdąży."
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "typ": "quiz",
+    "dzial": "Romantyzm",
+    "temat": "Quiz: „Kordian” i dramat romantyczny",
+    "opis": "Słowacki i cechy dramatu romantycznego – trzy pytania.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "QUIZ 🧠",
+        "tytul": "„Kordian” – **szybki test**",
+        "pod": "3 pytania 👉"
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Gdzie Kordian wygłasza monolog „Jam jest posąg człowieka na posągu świata”?",
+        "odp": [
+          "w Watykanie",
+          "w Londynie",
+          "na Mont Blanc",
+          "w katedrze"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "C. na Mont Blanc",
+        "tresc": "Tam odnajduje cel: **walkę o ojczyznę**."
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Dlaczego Kordian nie zabija cara?",
+        "odp": [
+          "Prezes go powstrzymuje",
+          "pokonują go Strach i Imaginacja",
+          "car wyjeżdża z Warszawy",
+          "zdradza go Laura"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. pokonują go Strach i Imaginacja",
+        "tresc": "Bohater **mdleje** pod drzwiami sypialni cara."
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Która cecha NIE pasuje do dramatu romantycznego?",
+        "odp": [
+          "synkretyzm rodzajowy",
+          "postacie fantastyczne",
+          "przestrzeganie trzech jedności",
+          "otwarte zakończenie"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "C. przestrzeganie trzech jedności",
+        "tresc": "Romantycy **łamali** tę antyczną zasadę."
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "typ": "lekcja",
+    "dzial": "Romantyzm",
+    "temat": "„Nie-Boska komedia”",
+    "opis": "Krasiński o rewolucji, w której przegrywają obie strony. Najważniejsze fakty i postacie.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #48",
+        "tytul": "Rewolucja, w której **nikt nie wygrywa**",
+        "pod": "„Nie-Boska komedia” Krasińskiego 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Podstawowe fakty",
+        "punkty": [
+          "Autor: **Zygmunt Krasiński**, wyd. **1835** (anonimowo)",
+          "Dramat **romantyczny**",
+          "Część rodzinna i część **społeczna**"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Dramat rodzinny",
+        "punkty": [
+          "Hrabia **Henryk** – poeta, goni za ułudą poezji",
+          "Jego żona **Maria** popada w obłęd i umiera",
+          "Syn **Orcio** – niewidomy, ma dar poezji"
+        ]
+      },
+      {
+        "t": "porownanie",
+        "tytul": "Dramat społeczny",
+        "lewa": {
+          "naglowek": "Henryk",
+          "punkty": [
+            "Broni **arystokracji**",
+            "Ostatnia twierdza: **Okopy Świętej Trójcy**",
+            "Rzuca się w **przepaść**"
+          ]
+        },
+        "prawa": {
+          "naglowek": "Pankracy",
+          "punkty": [
+            "Wódz **rewolucji**",
+            "Zwycięża w walce",
+            "Umiera, widząc **Chrystusa**"
+          ]
+        }
+      },
+      {
+        "t": "cytat",
+        "cytat": "Galilaee, vicisti!",
+        "autor": "Z. Krasiński, „Nie-Boska komedia”",
+        "opis": "„Galilejczyku, zwyciężyłeś!” – ostatnie słowa Pankracego. Historię rozstrzyga **Bóg**."
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "typ": "lekcja",
+    "dzial": "Romantyzm",
+    "temat": "Postawy romantyczne",
+    "opis": "Mesjanizm, prometeizm, wallenrodyzm i winkelriedyzm – cztery pojęcia, które warto znać.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #49",
+        "tytul": "4 **-izmy** romantyzmu",
+        "pod": "Zapisz – przydadzą się w wypracowaniu 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Mesjanizm i prometeizm",
+        "punkty": [
+          "**Mesjanizm** – Polska cierpi za inne narody jak Chrystus",
+          "Przykład: **Widzenie księdza Piotra**",
+          "**Prometeizm** – bunt i poświęcenie dla dobra ludzi",
+          "Przykład: **Konrad** w Wielkiej Improwizacji"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Wallenrodyzm",
+        "punkty": [
+          "Walka z wrogiem **podstępem** i zdradą",
+          "Poświęcenie **honoru** dla ojczyzny",
+          "Źródło: „**Konrad Wallenrod**” Mickiewicza (1828)"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Winkelriedyzm",
+        "punkty": [
+          "**Poświęcenie** się za innych",
+          "Od Arnolda **Winkelrieda** – szwajcarskiego bohatera",
+          "Źródło: „**Kordian**” – „Polska Winkelriedem narodów!”"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Jak to wykorzystać?",
+        "punkty": [
+          "Każde pojęcie to gotowy **kontekst** do tematu o poświęceniu",
+          "Dobrze pasują do tematów o **patriotyzmie** i **buncie**"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "typ": "quiz",
+    "dzial": "Romantyzm",
+    "temat": "Quiz: romantyzm – powtórka",
+    "opis": "Z jakiego utworu pochodzi cytat? Powtórka z całego romantyzmu.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "QUIZ 🧠",
+        "tytul": "Romantyzm: **wielka powtórka**",
+        "pod": "Rozpoznasz te cytaty? 👉"
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Z jakiego utworu pochodzi cytat: „Jedźmy, nikt nie woła”?",
+        "odp": [
+          "„Pan Tadeusz”",
+          "„Stepy akermańskie”",
+          "„Romantyczność”",
+          "„Kordian”"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. „Stepy akermańskie”",
+        "tresc": "Pielgrzym nie słyszy głosu z **Litwy**."
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Kto wypowiada słowa „Galilaee, vicisti!”?",
+        "odp": [
+          "Henryk",
+          "Konrad",
+          "Pankracy",
+          "ksiądz Piotr"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "C. Pankracy",
+        "tresc": "Wódz rewolucji umiera, widząc **Chrystusa**."
+      },
+      {
+        "t": "pytanie",
+        "tresc": "Walka z wrogiem podstępem, kosztem honoru, to:",
+        "odp": [
+          "mesjanizm",
+          "wallenrodyzm",
+          "winkelriedyzm",
+          "prometeizm"
+        ]
+      },
+      {
+        "t": "odpowiedz",
+        "poprawna": "B. wallenrodyzm",
+        "tresc": "Od „**Konrada Wallenroda**” Mickiewicza."
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "typ": "lekcja",
+    "dzial": "Pozytywizm",
+    "temat": "Pozytywizm – ramy i cechy epoki",
+    "opis": "Po romantycznych zrywach przychodzi czas na rozum i pracę. Pozytywizm w pigułce.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "EPOKI #50",
+        "tytul": "Mniej marzeń, **więcej pracy**",
+        "pod": "Pozytywizm w pigułce 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Ramy czasowe",
+        "punkty": [
+          "Polska: **1864** – ok. **1890**",
+          "Początek: upadek **powstania styczniowego**",
+          "Nazwa od filozofii **Augusta Comte’a**"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Filozofia epoki",
+        "punkty": [
+          "**Scjentyzm** – wiara w naukę",
+          "**Empiryzm** – wiedza z doświadczenia",
+          "**Utylitaryzm** – liczy się pożytek (J.S. Mill)",
+          "**Ewolucjonizm** – teoria Darwina"
+        ]
+      },
+      {
+        "t": "porownanie",
+        "tytul": "Romantyzm vs pozytywizm",
+        "lewa": {
+          "naglowek": "Romantyzm",
+          "punkty": [
+            "Uczucie, wiara",
+            "Walka **zbrojna**",
+            "Wybitna jednostka"
+          ]
+        },
+        "prawa": {
+          "naglowek": "Pozytywizm",
+          "punkty": [
+            "**Rozum**, nauka",
+            "**Praca** dla kraju",
+            "Społeczeństwo"
+          ]
+        }
+      },
+      {
+        "t": "punkty",
+        "tytul": "Literatura",
+        "punkty": [
+          "Dominuje **proza**: powieść i nowela",
+          "Realizm – świat pokazany **wiernie**",
+          "Literatura ma **uczyć** i służyć społeczeństwu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "typ": "lekcja",
+    "dzial": "Język",
+    "temat": "Przecinek – 5 zasad",
+    "opis": "Interpunkcja też się liczy. Pięć zasad stawiania przecinka, które warto znać na pamięć.",
+    "slajdy": [
+      {
+        "t": "okladka",
+        "nad": "JĘZYK #10",
+        "tytul": "Przecinek, który **ratuje zdanie**",
+        "pod": "5 zasad do zapamiętania 👉"
+      },
+      {
+        "t": "punkty",
+        "tytul": "Przecinek stawiamy przed:",
+        "punkty": [
+          "**że, żeby, ponieważ, który, gdy**",
+          "„Wiem, **że** Kordian zemdlał.”",
+          "„To bohater, **który** się zmienia.”"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Nie stawiamy przed:",
+        "punkty": [
+          "**i, oraz, lub, albo, ani**",
+          "„Czytam powieść **i** robię notatki.”"
+        ],
+        "uwaga": "Wyjątek: gdy spójnik się **powtarza**: „i ten, i tamten”."
+      },
+      {
+        "t": "punkty",
+        "tytul": "Imiesłów na -ąc, -łszy",
+        "punkty": [
+          "Oddzielamy go **przecinkiem**",
+          "„**Czytając** lekturę, robiłem notatki.”",
+          "„**Przeczytawszy** list, wyszedł z domu.”"
+        ]
+      },
+      {
+        "t": "punkty",
+        "tytul": "Przecinek stawiamy też przed:",
+        "punkty": [
+          "**ale, lecz, jednak, a** (przeciwstawienie)",
+          "„Chciał zabić cara, **ale** zemdlał.”"
+        ]
+      }
+    ]
   }
 ]
